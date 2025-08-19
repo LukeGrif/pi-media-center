@@ -1,0 +1,12 @@
+[Unit]
+Description=Media Organizer Watcher
+After=network.target
+
+[Service]
+ExecStart=/bin/bash /home/pi/watch_media.sh
+Restart=always
+User=pi
+WorkingDirectory=/home/pi
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,12 @@
+[Unit]
+Description=Kodi Media Center
+After=systemd-user-sessions.service network.target sound.target
+
+[Service]
+User=pi
+ExecStart=/usr/bin/kodi-standalone
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=graphical.target
